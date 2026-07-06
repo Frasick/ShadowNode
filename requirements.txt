@@ -1,0 +1,11 @@
+aiohttp
+aiohttp-socks
+requests
+beautifulsoup4
+colorama
+telethon
+Pillow
+python-whois
+PyPDF2
+python-docx
+lxml
